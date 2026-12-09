@@ -1,5 +1,7 @@
 # withnate-pet-photo-check
 
+[![CI](https://github.com/N-Graves/withnate-pet-photo-check/actions/workflows/ci.yml/badge.svg)](https://github.com/N-Graves/withnate-pet-photo-check/actions/workflows/ci.yml)
+
 Check whether a photo is good enough to print before you send it. It was written for custom pet
 portraits and works for any photo with a clear subject.
 
